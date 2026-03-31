@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Libros</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Catálogo de Libros</h1>
+    </header>
+    <div class="contenedor">
+        <section id="Libronuevo" class="form-section">
+            <h2>Registrar Nuevo Libro</h2>
+                <form id="formulario" novalidate>
+            <input type="text" id="titulo" placeholder="Título">
+            <span id="errorTitulo" class="error"></span><br>
+            <input type="text" id="autor" placeholder="Autor">
+            <span id="errorAutor" class="error"></span><br>
+            <input type="number" id="anio" min="1000" max="2026" placeholder="Año"><br>
+            <span id="errorAnio" class="error"></span><br>
+            <select id="genero">
+                <option value="" disabled selected>Selecciona un género</option>
+                <option value="Ficción">Ficción</option>
+                <option value="No Ficción">No Ficción</option>
+                <option value="Romance">Romance</option>
+                <option value="Biografía">Biografía</option>
+                <option value="Ciencia Ficción">Ciencia Ficción</option>
+            </select>
+            <span id="errorGenero" class="error"></span><br>
+
+            <button type="submit" id="botonAgregar" class="boton-agregar">Agregar nuevo Libro</button>
+        </form>
+        </section>
+
+            <section id="Filtros" class="filtros-seccion">
+            <input type="text" id="Buscar" placeholder="Buscar libro"><br>
+            <select id="filtroGenero">
+                <option value="Todos los géneros">Todos los géneros</option>
+                <option value="Ficción">Ficción</option>
+                <option value="No Ficción">No Ficción</option>
+                <option value="Romance">Romance</option>
+                <option value="Biografía">Biografía</option>
+                <option value="Ciencia Ficción">Ciencia Ficción</option>
+            </select>
+            </section>
+
+            <section id="seccionListado">
+            <h2>Lista de Libros</h2>
+            <div id="listaLibros">
+            </div>
+            </section>
+    </div>
+    <script src="js/validation.js"></script>
+</body>
+</html>
+

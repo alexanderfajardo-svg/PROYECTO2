@@ -1,0 +1,116 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff8ca;
+    color: #000000;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+header{
+    background-color: #2d34fc;
+    color: #ffffff;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contenedor{
+    max-width: 1000px;
+    margin: 0 auto;
+
+}
+
+.form-section{
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 30px;
+    border: 1px solid #0059ff;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 05);
+}
+
+.filtros-seccion{
+    background-color: #ffffff;
+    padding: 15px 25px;
+    margin-bottom: 20px;
+    border: 1px solid #607e00;
+    display: flex;
+    gap: 15px;
+}
+
+input, select{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+.boton-agregar{
+    background-color: #28a745;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    width: 100%;
+}
+
+#sección\ de\ Listado{
+    margin-top: 20px;
+}
+
+#lista\ de\ libros{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.libro-card{
+    background: rgb(255, 255, 255);
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #007bff;
+    min-width: 250px;
+
+}
+
+.error{
+    color: red;
+    font-size: 0.85rem;
+    font-weight: bold;
+    display: block;
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
+
+.btn-borrar{
+    background-color: #ff0000;
+    color: #ffffff;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.btn-editar{
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
